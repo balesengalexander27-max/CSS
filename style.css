@@ -1,0 +1,62 @@
+
+
+body {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 12px;
+}
+
+h1{
+    text-align; center;
+    text-decoration: line-through;
+}
+
+h3 {
+  color: greenyellow;
+  background-color: azure;
+  border: 1px dotted black;
+  width: 200px;
+  text-decoration: underline;
+}
+
+/* Comment tag */
+
+#work_title {
+  color: aquamarine;
+  border: 1px dashed green;
+}
+
+.box {
+  width: 200px;
+  height: auto;
+  border: 1px groove goldenrod;
+  margin-top: 5px;
+  margin-left: 25px;
+  margin-bottom: 5%;
+  margin-right: 3%;
+  padding-top: 13%;
+  padding-left: 10%;
+  padding-right: 10%;
+  padding-bottom: 13%;
+}
+
+.box_3 {
+  width: 200px;
+  height: auto;
+  border-style: solid;
+  border-color: brown;
+  border-width: 1px;
+  margin: 5px 3px 5% 3%;
+  padding: 10%;
+}
+
+P {
+  color: brown;
+}
+
+#hobbies {
+        text-transform: capitalize;
+}
+
+#hobbies ul li {
+  text-transform: uppercase;
+}
